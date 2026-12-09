@@ -1,0 +1,534 @@
+{
+  "meta": {
+    "brandName": "DEEPX",
+    "fullName": "DEEPAKKUMAR S",
+    "firstName": "Deepakkumar",
+    "lastName": "S.",
+    "tagline": "INTELLIGENCE FOR WHAT MATTERS",
+    "subTagline": "Est. 2023 | Embedded Systems, IIoT & Edge AI",
+    "rolePrimary": "Electronics & Communication Engineer",
+    "roleSecondary": "Embedded, IIoT & AI Developer",
+    "location": "Chennai, Tamil Nadu, India",
+    "email": "deepxos0210@gmail.com",
+    "phone": "+91 7305396181",
+    "availability": "Open to Core Embedded, IIoT, EV & AI Engineering Roles",
+    "portraitUrl": "",
+    "socials": {
+      "github": "https://github.com/deepxotechie",
+      "linkedin": "https://www.linkedin.com/in/deepxotechie",
+      "email": "mailto:deepxos0210@gmail.com",
+      "phone": "tel:+917305396181"
+    }
+  },
+  "stats": [
+    {
+      "label": "Engineering Projects",
+      "value": "08",
+      "suffix": "+"
+    },
+    {
+      "label": "Industrial Internships",
+      "value": "04",
+      "suffix": ""
+    },
+    {
+      "label": "IEEE Publications",
+      "value": "02",
+      "suffix": ""
+    },
+    {
+      "label": "DSA Problems Solved",
+      "value": "570",
+      "suffix": "+"
+    }
+  ],
+  "about": {
+    "headline": "Bridging Silicon-Level Hardware Precision with Autonomous Edge Intelligence.",
+    "paragraphs": [
+      "I am Deepakkumar S (DEEPX), a final-year B.E. Electronics and Communication Engineering (Advanced Communication Technology) undergraduate at Chennai Institute of Technology with a CGPA of 7.61.",
+      "My engineering work spans the complete hardware-to-cloud spectrum: programming bare-metal STM32 and ESP32 microcontrollers, architecting Industrial IoT (IIoT) and SCADA telemetry systems, working with automotive communication buses (CAN, LIN, MODBUS, AUTOSAR), and deploying computer vision and machine learning models at the edge.",
+      "Through industrial internships at Hyundai Motors India Limited and Integral Coach Factory (ICF), two IEEE conference publications, a patent-pending agritech hardware system (GrowBot), and winning 1st Prize in IDEA TALK at Tata Technologies InnoVent 2026, I focus on building resilient systems engineered for real-world deployment."
+    ],
+    "languages": [
+      {
+        "name": "Tamil",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Fluent"
+      }
+    ],
+    "coreFocus": [
+      "Embedded Firmware & RTOS (STM32, ESP32, Raspberry Pi)",
+      "Industrial IoT (IIoT), SCADA & EV Manufacturing Telemetry",
+      "Automotive Protocols (CAN, LIN, MODBUS, AUTOSAR)",
+      "Edge Computer Vision, Predictive Maintenance & Python AI Pipelines"
+    ]
+  },
+  "education": [
+    {
+      "id": "edu-cit",
+      "period": "2023 \u2013 2027 (Present)",
+      "year": "2023",
+      "degree": "Bachelor of Engineering in Electronics & Communication Engineering",
+      "specialization": "Advanced Communication Technology",
+      "institution": "Chennai Institute of Technology",
+      "location": "Chennai, Tamil Nadu, India",
+      "score": "CGPA: 7.61",
+      "status": "Active Node",
+      "highlights": [
+        "Specialized curriculum in Advanced Communication Technology, Embedded Systems, Microsensors & Nanosensors, and Industrial IoT.",
+        "Active innovator across national hardware/AI hackathons, IEEE research groups, and Media Committee Head for technical clubs.",
+        "Consistent problem-solving track record with 570+ algorithmic problems solved across LeetCode, SkillRack, and CodeChef."
+      ],
+      "tags": [
+        "ECE",
+        "Advanced Communication Tech",
+        "Embedded Systems",
+        "IIoT",
+        "CGPA 7.61"
+      ]
+    }
+  ],
+  "internships": [
+    {
+      "id": "int-otomatiks",
+      "period": "May 2024 \u2013 June 2024",
+      "year": "2024",
+      "role": "Robotics & Development Intern",
+      "organization": "OTOMATIKS",
+      "location": "Tamil Nadu, India",
+      "domain": "Robotics R&D & STEM Curriculum",
+      "summary": "Implemented practical robotics R&D workflows, authored two structured technical courses for the organization's curriculum, and mentored students as a trainee instructor.",
+      "highlights": [
+        "Executed hands-on prototyping and testing in the Robotics & Development (R&D) division.",
+        "Designed 2 complete new courses integrated into OTOMATIKS's existing robotics training curriculum.",
+        "Conducted practical lab sessions and guided student cohorts as a trainee teacher."
+      ],
+      "tags": [
+        "Robotics R&D",
+        "Curriculum Design",
+        "Embedded Prototyping",
+        "Technical Mentorship"
+      ]
+    },
+    {
+      "id": "int-icf",
+      "period": "November 2024",
+      "year": "2024",
+      "role": "Electrical & Electronics Intern",
+      "organization": "Integral Coach Factory (ICF) \u2014 Indian Railways",
+      "location": "Chennai, India",
+      "domain": "Heavy Rail Manufacturing & IIoT",
+      "summary": "Gained industrial exposure in the Electrical & Electronics department, analyzing LHB and Vande Bharat coach electrical architectures, IIoT integration, and SCADA systems.",
+      "highlights": [
+        "Studied end-to-end electrical distribution, control panels, and manufacturing workflows for LHB and Vande Bharat (VB) railway coaches.",
+        "Analyzed Industrial IoT (IIoT) telemetry and plant-floor SCADA monitoring architectures.",
+        "Observed quality assurance and testing standards in large-scale rolling-stock production."
+      ],
+      "tags": [
+        "IIoT",
+        "SCADA",
+        "LHB & Vande Bharat Coaches",
+        "Industrial Electrical Systems"
+      ]
+    },
+    {
+      "id": "int-hyundai",
+      "period": "December 2024 \u2013 January 2025",
+      "year": "2025",
+      "role": "Powertrain (P/T) Maintenance Intern",
+      "organization": "Hyundai Motors India Limited",
+      "location": "Sriperumbudur, Chennai, India",
+      "domain": "EV Manufacturing & Industrial Automation",
+      "summary": "Acquired hands-on industrial knowledge in Powertrain (P/T) maintenance, complete Electric Vehicle (EV) manufacturing lines, industrial networking, and SCADA automation.",
+      "highlights": [
+        "Worked alongside Powertrain (P/T) maintenance teams supporting high-throughput automotive and EV assembly lines.",
+        "Studied complete Electric Vehicle (EV) manufacturing processes, diagnostic checkpoints, and predictive upkeep.",
+        "Analyzed industrial communication networks and real-time SCADA supervision systems."
+      ],
+      "tags": [
+        "EV Manufacturing",
+        "Powertrain Maintenance",
+        "Industrial Networking",
+        "IIoT & SCADA"
+      ]
+    },
+    {
+      "id": "int-research",
+      "period": "Dec 2024 & May \u2013 June 2025",
+      "year": "2025",
+      "role": "IoT Research Intern",
+      "organization": "Academic & Applied IoT Research",
+      "location": "Chennai, India",
+      "domain": "IoT Systems & IEEE Scientific Publishing",
+      "summary": "Conducted applied research in Internet of Things architectures for precision agriculture and low-resource healthcare, culminating in peer-reviewed IEEE publications.",
+      "highlights": [
+        "Architected sensor-fusion hardware and cloud-assisted monitoring frameworks for smart agriculture and healthcare.",
+        "Authored, peer-reviewed, presented, and successfully published 2 research papers in IEEE-associated international conferences."
+      ],
+      "tags": [
+        "IoT Research",
+        "IEEE Publications",
+        "Sensor Fusion",
+        "Technical Writing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-spms",
+      "period": "February 2024",
+      "year": "2024",
+      "title": "SPMS \u2014 Smart Parking Management System",
+      "category": "Embedded & IoT",
+      "badge": "IoT Hardware + Mobile",
+      "summary": "IoT-based real-time data handling system utilizing embedded sensors for automated vehicle detection, parking slot monitoring, and dynamic slot allocation.",
+      "details": [
+        "Engineered multi-sensor vehicle presence detection nodes interfaced with a central microcontroller.",
+        "Built low-latency real-time hardware communication pipelines synchronized with a mobile application for live slot booking and guidance."
+      ],
+      "techStack": [
+        "Embedded C",
+        "Microcontrollers",
+        "IoT Sensors",
+        "Real-Time Telemetry",
+        "Mobile App"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-growbot",
+      "period": "June 2024",
+      "year": "2024",
+      "title": "GROWBOT SYSTEM \u2014 Automated Plant Care Ecosystem",
+      "category": "Embedded & IoT",
+      "badge": "Patent Applied | AICTE APF & YUKTI Shortlisted",
+      "summary": "Autonomous precision plant-care hardware system that analyzes soil composition, tracks environmental telemetry, and triggers closed-loop responses for optimal plant growth.",
+      "details": [
+        "Integrated multi-parameter soil composition, moisture, temperature, humidity, and light sensors with automated micro-actuation.",
+        "Filed Indian Patent for the integrated GrowBot architecture and published IEEE research findings at ICAISS-2025.",
+        "Shortlisted for AICTE Productization Fellowship (APF) and YUKTI Innovation Challenge 2025."
+      ],
+      "techStack": [
+        "ESP32 / Embedded",
+        "Soil & Climate Sensors",
+        "Closed-Loop Control",
+        "IoT Cloud",
+        "Patent Pending"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-weed-rover",
+      "period": "April 2025",
+      "year": "2025",
+      "title": "AI-Powered Weed Detection Rover & Farmer Assistant",
+      "category": "AI & Robotics",
+      "badge": "Autonomous Rover + CNN",
+      "summary": "Four-wheel autonomous agricultural rover combining ESP32 motor control, camera-based CNN weed detection, mechanical trimming actuation, and a crop-prediction chatbot.",
+      "details": [
+        "Designed a rugged 4-wheel mobile rover chassis controlled via ESP32 with real-time vision inference.",
+        "Trained and integrated a camera-based Convolutional Neural Network (CNN) to distinguish weeds from crops and actuate an onboard precision trimmer.",
+        "Developed a companion farmer-assisting mobile app featuring an intelligent crop-prediction chatbot."
+      ],
+      "techStack": [
+        "ESP32",
+        "Computer Vision (CNN)",
+        "Python",
+        "Autonomous Robotics",
+        "Chatbot App"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-stm32-health",
+      "period": "May \u2013 June 2025",
+      "year": "2025",
+      "title": "STM32-Powered Industrial Machine Health Monitoring System",
+      "category": "Embedded & Edge AI",
+      "badge": "Edge ML Predictive Maintenance",
+      "summary": "Embedded predictive maintenance system using vibration, temperature, and acoustic sensors interfaced with an STM32 microcontroller running edge ML anomaly detection.",
+      "details": [
+        "Acquired high-frequency vibration, acoustic, and thermal signatures on an STM32 microcontroller.",
+        "Implemented edge-based machine learning inference to detect early mechanical anomalies and predict remaining machine health against historical baselines."
+      ],
+      "techStack": [
+        "STM32",
+        "STM32CubeIDE",
+        "Edge ML",
+        "Vibration & Acoustic Sensors",
+        "Predictive Maintenance"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-night-sky",
+      "period": "May 2026",
+      "year": "2026",
+      "title": "Night Sky Star Extraction Engine",
+      "category": "Computer Vision & Python",
+      "badge": "Image Processing Pipeline",
+      "summary": "Python and Flask computer-vision pipeline that isolates and enhances stars from smartphone night-sky photos onto a pure black canvas with radial glow rendering.",
+      "details": [
+        "Combined bilateral noise filtering, CLAHE contrast normalization, and morphological background subtraction to separate faint stars from urban light pollution.",
+        "Built an interactive Flask web UI rendering extracted celestial points onto a pure black canvas with realistic radial glow shaders."
+      ],
+      "techStack": [
+        "Python",
+        "Flask",
+        "OpenCV / Image Processing",
+        "CLAHE",
+        "Bilateral Filtering"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-log-analyzer",
+      "period": "September \u2013 October 2026",
+      "year": "2026",
+      "title": "System Log Analyzer & Monitoring Dashboard",
+      "category": "Software & Cloud",
+      "badge": "Observability & Analytics",
+      "summary": "Python and Streamlit telemetry dashboard that parses LOG/TXT files, classifies INFO, WARNING, ERROR, and CRITICAL events, visualizes spikes, and exports filtered reports.",
+      "details": [
+        "Engineered high-speed Regex log parsers and Pandas aggregation pipelines to structure raw system and server logs.",
+        "Built interactive Plotly severity timelines, multi-level severity filters, and one-click downloadable incident audit reports."
+      ],
+      "techStack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "Plotly",
+        "Regex"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-hirelens",
+      "period": "September \u2013 October 2026",
+      "year": "2026",
+      "title": "HireLens AI \u2014 Intelligent Resume Screening & Job Matching Platform",
+      "category": "AI & NLP",
+      "badge": "NLP Candidate Ranking",
+      "summary": "Recruiter analytics dashboard that parses multi-format resumes, computes TF-IDF cosine similarity against job descriptions, pinpoints skill gaps, and ranks applicants.",
+      "details": [
+        "Built automated document ingestion pipelines supporting PDF (PyMuPDF) and Word (python-docx) resumes.",
+        "Implemented TF-IDF vectorization and cosine similarity scoring to compute objective match percentages, surface missing skills, and rank candidate pools."
+      ],
+      "techStack": [
+        "Python",
+        "Streamlit",
+        "TF-IDF & Cosine Similarity",
+        "PyMuPDF",
+        "python-docx"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    },
+    {
+      "id": "proj-cloud-api",
+      "period": "September \u2013 October 2026",
+      "year": "2026",
+      "title": "Cloud & API Performance Monitoring Platform",
+      "category": "Software & Cloud",
+      "badge": "FastAPI + SQL + Telemetry",
+      "summary": "End-to-end API observability platform built with Python, FastAPI, SQL, and Streamlit to monitor endpoint availability, track response latencies, and log incident reports.",
+      "details": [
+        "Architected asynchronous health-check workers using FastAPI and persistent SQL storage for historical latency metrics.",
+        "Implemented automated anomaly detection for HTTP failures and latency spikes with structured incident reporting."
+      ],
+      "techStack": [
+        "Python",
+        "FastAPI",
+        "SQL",
+        "Streamlit",
+        "API Observability"
+      ],
+      "repoUrl": "https://github.com/deepxotechie"
+    }
+  ],
+  "skills": {
+    "categories": [
+      {
+        "title": "Embedded Hardware & Boards",
+        "subtitle": "Microcontrollers & Edge Compute",
+        "items": [
+          "STM32F446RE",
+          "ESP32",
+          "Arduino",
+          "Raspberry Pi"
+        ]
+      },
+      {
+        "title": "Industrial & Automotive Protocols",
+        "subtitle": "Fieldbus & In-Vehicle Networks",
+        "items": [
+          "CAN",
+          "LIN",
+          "MODBUS",
+          "AUTOSAR (Basics)",
+          "I2C",
+          "SPI",
+          "UART / USART",
+          "Ethernet"
+        ]
+      },
+      {
+        "title": "Programming & Software",
+        "subtitle": "Firmware, AI & Backend",
+        "items": [
+          "Python",
+          "C (Basics)",
+          "Java (Basics)",
+          "SQL",
+          "FastAPI",
+          "Streamlit",
+          "Flask"
+        ]
+      },
+      {
+        "title": "Core Engineering Domains",
+        "subtitle": "Industrial & Intelligent Systems",
+        "items": [
+          "Embedded Systems",
+          "Internet of Things (IoT)",
+          "Industrial IoT (IIoT)",
+          "SCADA",
+          "Edge Machine Learning",
+          "Image Processing"
+        ]
+      },
+      {
+        "title": "IDEs, Simulation & Design Tools",
+        "subtitle": "Verification & Visual Engineering",
+        "items": [
+          "STM32CubeIDE",
+          "Keil \u00b5Vision5",
+          "Arduino IDE",
+          "MATLAB",
+          "LTspice",
+          "ARTOP",
+          "PCAN-View",
+          "Canva"
+        ]
+      }
+    ],
+    "codingPlatforms": [
+      {
+        "platform": "LeetCode",
+        "solved": 237,
+        "rating": "1373",
+        "badge": "Algorithmic Problem Solving"
+      },
+      {
+        "platform": "SkillRack",
+        "solved": 247,
+        "rating": "Active",
+        "badge": "C, Python & Java Tracks"
+      },
+      {
+        "platform": "CodeChef",
+        "solved": 86,
+        "rating": "1046",
+        "badge": "Competitive Programming"
+      }
+    ]
+  },
+  "publications": [
+    {
+      "id": "pub-smart-grow",
+      "date": "May 2025",
+      "title": "Smart Grow: A Personalized Plant Care System",
+      "venue": "3rd International Conference on Augmented Intelligence and Sustainable Systems (ICAISS-2025)",
+      "organizer": "CARE College of Engineering, Trichy \u2014 In association with IEEE",
+      "domain": "Internet of Things (IoT) & Precision Agriculture",
+      "abstract": "Investigates architectural challenges, multi-sensor soil/ambient feedback loops, and future objectives for an autonomous, personalized IoT plant care system."
+    },
+    {
+      "id": "pub-care-link",
+      "date": "October 2025",
+      "title": "Care Link: Compact Health Monitoring System for Low-Resourced Hospitals",
+      "venue": "10th International Conference on Communication and Electronics Systems (ICCES 2025)",
+      "organizer": "In association with IEEE",
+      "domain": "IoT & Machine Learning in Healthcare",
+      "abstract": "Proposes an affordable, compact multi-vital patient monitoring architecture integrating IoT telemetry and ML-assisted triage for low-resourced clinical environments."
+    }
+  ],
+  "certifications": [
+    {
+      "issuer": "NPTEL \u2014 IIT Kharagpur",
+      "title": "Introduction to Industry 4.0 and Industrial Internet of Things",
+      "score": "67% Certified"
+    },
+    {
+      "issuer": "NPTEL \u2014 IIT Guwahati",
+      "title": "Microsensors and Nanosensors",
+      "score": "70% Certified"
+    },
+    {
+      "issuer": "NPTEL \u2014 IIT Delhi",
+      "title": "Transducers for Instrumentation",
+      "score": "66% Certified"
+    },
+    {
+      "issuer": "Cisco Networking Academy",
+      "title": "CCNA, CyberOps, Cybersecurity Essentials & Networking Essentials",
+      "score": "Verified"
+    },
+    {
+      "issuer": "Cisco Networking Academy",
+      "title": "Python Essentials 1 & 2, Modern AI / Apply AI",
+      "score": "Verified"
+    },
+    {
+      "issuer": "ICT Academy & NIELIT",
+      "title": "Automation in UiPath Studio, Embedded for Beginners & Diploma in MS Office",
+      "score": "Certified"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-tata",
+      "year": "2026",
+      "rank": "1ST PRIZE WINNER",
+      "title": "IDEA TALK \u2014 Tata Technologies InnoVent 2026",
+      "description": "Won 1st Prize in IDEA TALK and shortlisted in Round 2 among the Top 31 teams nationwide out of 2,800+ competing teams."
+    },
+    {
+      "id": "ach-patent",
+      "year": "2024\u20132025",
+      "rank": "PATENT APPLIED",
+      "title": "GROWBOT Automated Plant Care System",
+      "description": "Filed formal patent application for the GrowBot autonomous soil-sensing and closed-loop plant care hardware system."
+    },
+    {
+      "id": "ach-aicte",
+      "year": "2025",
+      "rank": "NATIONAL SHORTLIST",
+      "title": "AICTE Productization Fellowship (APF) & YUKTI Innovation Challenge 2025",
+      "description": "Shortlisted for national productization funding and innovation incubation under MoE's YUKTI & AICTE APF."
+    },
+    {
+      "id": "ach-hackathons",
+      "year": "2024",
+      "rank": "NATIONAL FINALIST",
+      "title": "ELECTROTHON-24, IDEATHON-24 & AGRITECH HACKATHON (Mumbai)",
+      "description": "Reached grand finale rounds across three premier national hardware, electronics, and agritech innovation hackathons."
+    },
+    {
+      "id": "ach-ieee",
+      "year": "2025",
+      "rank": "IEEE AUTHOR",
+      "title": "Dual Peer-Reviewed IEEE Conference Publications",
+      "description": "Published and presented two original engineering research papers in IoT and Smart Healthcare at IEEE-associated conferences."
+    },
+    {
+      "id": "ach-media",
+      "year": "2023\u2013Present",
+      "rank": "LEADERSHIP",
+      "title": "Media Committee Head \u2014 Technical Clubs & Media",
+      "description": "Directed visual branding, digital media production, and technical event campaigns across student engineering clubs."
+    }
+  ]
+}
